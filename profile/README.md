@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/servivc-logo.png" alt="ServiVC Logo" width="220" />
+  <img src="https://raw.githubusercontent.com/ServiVC/.github/main/assets/servivc-logo.png" alt="ServiVC Logo" width="220" />
 </p>
 
 <h1 align="center">ServiVC</h1>
